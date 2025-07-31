@@ -6,3 +6,4 @@
 - 2025-07-30: document deployment steps
 - 2025-07-31: reduce contract size
 - 2025-07-31: add pinata upload helper
+- 2025-07-31: fix nonce handling in mint
