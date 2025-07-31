@@ -4,3 +4,4 @@
 - 2025-07-27: optimize tokenURI loop
 - 2025-07-27: update license headers
 - 2025-07-30: document deployment steps
+- 2025-07-31: reduce contract size
