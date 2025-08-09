@@ -8,3 +8,4 @@
 - 2025-07-31: add pinata upload helper
 - 2025-07-31: fix nonce handling in mint
 - 2025-08-09: add events for tracking
+- 2025-08-09: add whitelist merkle verification
