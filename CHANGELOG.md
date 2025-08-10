@@ -11,3 +11,4 @@
 - 2025-08-09: add whitelist merkle verification
 - 2025-08-10: bump dependency versions
 - 2025-08-10: add collection config
+- 2025-08-10: update README with setup instructions
